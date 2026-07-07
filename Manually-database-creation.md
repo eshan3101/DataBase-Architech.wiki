@@ -1,7 +1,10 @@
 1:Login as Oracle User
     a)Check environment variables.
+
 <img width="413" height="64" alt="image" src="https://github.com/user-attachments/assets/247478ec-21ac-4cc1-9698-1369c85ce363" />
+
     b)If SID is not set:
+
 <img width="440" height="128" alt="image" src="https://github.com/user-attachments/assets/b3824277-9b9f-44ed-9d86-8c9d6c13cb74" />
 
 2: Create Required Directories and checking it
